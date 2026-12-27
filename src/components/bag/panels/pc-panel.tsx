@@ -16,7 +16,7 @@ export function PcPanel() {
               {profile.pcName}
             </p>
             <p className="mt-1 truncate text-sm font-medium text-foreground">
-              @{profile.githubHandle} · {profile.stats[1].value} repos
+              @{profile.githubHandle}
             </p>
           </div>
         </div>

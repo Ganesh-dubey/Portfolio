@@ -2,8 +2,8 @@
 
 import { useCallback, useEffect, useState } from "react";
 import Image from "next/image";
-import { profile } from "@/data/profile";
 import { withBasePath } from "@/lib/base-path";
+import { profile } from "@/data/profile";
 import { sfx } from "@/lib/sfx";
 import { cn } from "@/lib/utils";
 
@@ -75,20 +75,27 @@ export function PixelAvatar({
   const { line, cycle } = useTrainerDialogue();
   const typedLine = useTypewriterLine(line);
   const size = cellSize * SIZE_UNIT;
+  const [portraitUnavailable, setPortraitUnavailable] = useState(false);
 
   const frame = (
     <span
       className="pixel-frame-inner pixel-corners pixel-corners-sm relative block overflow-hidden bg-[var(--pixel-cream)]"
       style={{ width: size, height: size }}
     >
-      <Image
-        src={withBasePath("/me.png")}
-        alt={profile.name}
-        fill
-        sizes={`${size}px`}
-        className="object-cover"
-        priority
-      />
+      {portraitUnavailable ? (
+        <span className="grid h-full place-items-center bg-[var(--pixel-yellow)] font-pixel text-[var(--pixel-ink)]" style={{ fontSize: size * 0.32 }}>
+          {profile.initials}
+        </span>
+      ) : (
+        <Image
+          src={withBasePath("/image.webp")}
+          alt={profile.name}
+          fill
+          unoptimized
+          className="object-cover"
+          onError={() => setPortraitUnavailable(true)}
+        />
+      )}
     </span>
   );
 

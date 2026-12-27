@@ -6,12 +6,12 @@ import { useGSAP } from "@gsap/react";
 import { gsap } from "@/lib/gsap";
 import { profile } from "@/data/profile";
 import { projects, type ProjectCategory } from "@/data/projects";
-import { BookOpen, ChevronDown, Swords, Zap } from "lucide-react";
+import { BookOpen, ChevronDown } from "lucide-react";
 import { PixelAvatar } from "@/components/pixel/pixel-avatar";
 import { TypeBadge } from "@/components/pixel/type-badge";
 import { useBag } from "./bag-provider";
 
-const ENCOUNTER_LINE = "a wild full-stack systems engineer appeared!";
+const ENCOUNTER_LINE = "a wild SAP ABAP developer appeared!";
 
 function useTypewriter(text: string, speed = 32, delay = 150) {
   const [output, setOutput] = useState("");
@@ -51,7 +51,7 @@ const FOCUS_CORNERS = [
 ] as const;
 
 export function IntroScreen() {
-  const { openBag, setActiveId } = useBag();
+  const { openBag } = useBag();
   const scope = useRef<HTMLDivElement>(null);
   const typedEncounterLine = useTypewriter(ENCOUNTER_LINE);
   const [phase, setPhase] = useState<string>("");

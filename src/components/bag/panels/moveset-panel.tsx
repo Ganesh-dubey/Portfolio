@@ -40,12 +40,14 @@ const ACCENT: Record<string, string> = {
 };
 
 const TYPE_ELEMENT: Record<string, string> = {
-  "AI & ML": "PSYCHIC / AGENTIC",
+  Cloud: "WATER / S4",
+  "Reports & forms": "FIRE / OUTPUT",
+  "SAP modules": "STEEL / SD & PP",
   Languages: "ELECTRIC / LOGIC",
   Frontend: "WATER / UI & UX",
-  Backend: "FIRE / SERVERS",
+  Backend: "FIRE / ABAP",
   Databases: "DRAGON / STORAGE",
-  Tools: "STEEL / DEVOPS",
+  Tools: "STEEL / TOOLS",
 };
 
 export function MovesetPanel() {
@@ -68,7 +70,7 @@ export function MovesetPanel() {
               Trainer Moveset & Technical Type Matchups
             </h3>
             <p className="text-xs text-muted-foreground">
-              Battle-tested skills categorized by technical domain & power proficiency.
+              SAP development, functional experience and tools.
             </p>
           </div>
         </div>

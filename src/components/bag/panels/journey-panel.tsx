@@ -24,7 +24,7 @@ export function JourneyPanel() {
               Trainer Journey & League Battles
             </h3>
             <p className="text-xs text-muted-foreground">
-              Milestone achievements, enterprise engineering, & production deployments.
+              My SAP ABAP experience at Expound Technivo.
             </p>
           </div>
         </div>
@@ -39,7 +39,7 @@ export function JourneyPanel() {
           aria-hidden="true"
         />
         {experience.map((role, idx) => (
-          <li key={role.company} className="relative">
+          <li key={`${role.company}-${role.period}`} className="relative">
             {/* Gym Badge marker */}
             <span
               className={`journey-badge absolute -left-8 top-1 flex items-center justify-center border-2 border-[var(--pixel-cream)] ${

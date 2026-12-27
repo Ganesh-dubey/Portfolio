@@ -10,9 +10,9 @@ const current = experience.find((e) => e.current) ?? experience[0];
 
 /** Curated at-a-glance summary — every value traces back to app data
  * (experience.ts / education.ts / profile.about), nothing invented. */
-const RESUME_TAGS = ["full-stack", "multi-agent ai", "freelance"];
-const CORE_STACK = ["Next.js", "TypeScript", "Node.js"].join(", ");
-const FOCUS_LINE = "Full-stack + agentic AI systems";
+const RESUME_TAGS = ["SAP ABAP", "SD", "PP"];
+const CORE_STACK = ["ABAP", "CDS Views", "OData"].join(", ");
+const FOCUS_LINE = "SAP S/4HANA Public & Private Cloud";
 
 /** Documents panel — file card, highlight tags, and a stat block that
  * mirrors the Trainer ID rows, so the tab doesn't read as an empty page. */
@@ -27,9 +27,9 @@ export function DocumentsPanel() {
             <FileText size={22} />
           </span>
           <div className="min-w-0">
-            <p className="truncate text-sm font-semibold text-foreground">Ayush_Gupta_Resume.pdf</p>
+            <p className="truncate text-sm font-semibold text-foreground">{profile.links.resume.split("/").pop()}</p>
             <p className="mt-0.5 font-pixel text-[8px] uppercase tracking-wide text-muted-foreground">
-              pdf · one page · latest
+              pdf · one page · through November 2026
             </p>
           </div>
         </div>
@@ -62,7 +62,7 @@ export function DocumentsPanel() {
       </div>
 
       <div className="border-2 border-border bg-card p-5">
-        <p className="font-pixel text-[8px] uppercase tracking-wide text-muted-foreground">resume at a glance</p>
+        <p className="font-pixel text-[8px] uppercase tracking-wide text-muted-foreground">current profile</p>
         <div className="mt-4">
           <StatRows
             rows={[
@@ -75,9 +75,7 @@ export function DocumentsPanel() {
         </div>
       </div>
 
-      <p className="text-center text-sm leading-relaxed text-muted-foreground">
-        Last synced 22 Aug 2026 · always up to date!
-      </p>
+
     </div>
   );
 }

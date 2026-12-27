@@ -26,7 +26,7 @@ export function TrainerIdPanel() {
 
         <dl className="mt-4 space-y-2.5">
           <Row label="status" value={profile.status} />
-          <Row label="current" value={`${current.role} @ ${current.company}`} />
+          <Row label={current.current ? "current" : "latest"} value={`${current.role} @ ${current.company}`} />
           <Row label="location" value={profile.location} />
         </dl>
 

@@ -121,7 +121,7 @@ export function PokegearPanel() {
               <span className="font-pixel text-[8px] font-bold text-[var(--pixel-ink)] uppercase">PC STORAGE</span>
             </div>
             <p className="font-pixel text-[8px] uppercase tracking-wide text-foreground font-bold">
-              GITHUB CODEVAULT ({profile.stats[1].value} REPOS)
+              GITHUB PROFILE
             </p>
             <p className="mt-1 truncate text-sm font-semibold text-foreground">
               @{profile.githubHandle}
@@ -143,10 +143,10 @@ export function PokegearPanel() {
               <span className="font-pixel text-[8px] font-bold text-[var(--pixel-red)] uppercase">ITEM BAG</span>
             </div>
             <p className="font-pixel text-[8px] uppercase tracking-wide text-foreground font-bold">
-              LATEST RESUME (PDF)
+              RESUME (PDF)
             </p>
             <p className="mt-1 truncate text-sm font-semibold text-foreground">
-              Ayush_Gupta_Resume.pdf
+              {profile.links.resume.split("/").pop()}
             </p>
           </div>
           <div className="mt-4 pt-3 border-t border-[var(--pixel-red)]/30 flex items-center gap-2">

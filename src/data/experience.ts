@@ -9,33 +9,27 @@ interface ExperienceEntry {
   tags: string[];
 }
 
-/* Newest first. The first entry marked `current: true` feeds the intro
- * screen and trainer card. */
 export const experience: ExperienceEntry[] = [
   {
-    role: "Systems Engineer",
-    company: "Tata Consultancy Services",
-    companyUrl: "https://www.tcs.com",
-    period: "Jun 2026 — Present",
+    role: "SAP ABAP Trainee",
+    company: "Expound Technivo Pvt. Ltd.",
+    period: "December 2026 – Present",
     current: true,
-    domain: "Enterprise-Scale Projects",
-    points: [
-      "Joined the Digital track, applying full-stack skills to enterprise-scale projects.",
-      "Deepening expertise in full-stack architecture, agentic AI systems and scalable backend design.",
-      "Still building independently — see the Projectdex for open-source work.",
-    ],
-    tags: ["Enterprise", "Full-Stack", "Next.js", "TypeScript"],
+    domain: "SAP ABAP",
+    points: ["Continued at Expound Technivo as an ABAP trainee after completing my internship in November 2026."],
+    tags: ["ABAP"],
   },
-  // {
-  //   role: "Freelance Full-Stack Developer",
-  //   company: "Independent Clients",
-  //   period: "2025 — 2026", // REPLACE: exact months if you want them
-  //   current: false,
-  //   domain: "Production Systems for Real Businesses",
-  //   points: [
-  //     "Shipped a shift-scheduling backend to production for a Canada-based construction company.",
-  //     "Built a zero-cost, Git-backed CMS website for Ayushman Hospitals.",
-  //   ],
-  //   tags: ["Node.js", "CMS", "Client Delivery"],
-  // },
+  {
+    role: "SAP ABAP Intern",
+    company: "Expound Technivo Pvt. Ltd.",
+    period: "July 2026 – November 2026",
+    current: false,
+    domain: "SAP S/4HANA Public & Private Cloud",
+    points: [
+      "Worked with functional consultants to turn sales and production planning requirements into ABAP reports and forms.",
+      "Developed and debugged reports, forms and Data Dictionary objects across two SAP cloud environments.",
+      "Created custom tables and added validation events to check master data during maintenance.",
+    ],
+    tags: ["ABAP", "SD", "PP", "DDIC", "TMG"],
+  },
 ];

@@ -12,13 +12,8 @@ interface PixelType {
 }
 
 export const CATEGORY_TYPE: Record<ProjectCategory, PixelType> = {
-  "Embedded Systems": { name: "Fire", className: "type-fire" },
-  Automation: { name: "Electric", className: "type-electric" },
-  Robotics: { name: "Steel", className: "type-steel" },
-  "AI / ML": { name: "Psychic", className: "type-psychic" },
-  "Computer Vision": { name: "Bug", className: "type-bug" },
-  Infrastructure: { name: "Ground", className: "type-ground" },
-  "Web Development": { name: "Water", className: "type-water" },
+  "Sales & Distribution": { name: "Water", className: "type-water" },
+  "Production Planning": { name: "Steel", className: "type-steel" },
 };
 
 /**

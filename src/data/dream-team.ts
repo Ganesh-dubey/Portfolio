@@ -35,7 +35,7 @@ export const DREAM_TEAM: DreamPokemon[] = [
     hp: 100,
     maxHp: 100,
     image: "/pokemon/charizard.gif",
-    role: "High Impact System Architect",
+    role: "SAP Integration",
     ability: "Blaze / Seismic Toss",
   },
   {
@@ -46,7 +46,7 @@ export const DREAM_TEAM: DreamPokemon[] = [
     hp: 100,
     maxHp: 100,
     image: "/pokemon/greninja.gif",
-    role: "Full-Stack Stealth Automation",
+    role: "ABAP Debugging",
     ability: "Battle Bond / Water Shuriken",
   },
   {
@@ -79,7 +79,7 @@ export const DREAM_TEAM: DreamPokemon[] = [
     hp: 100,
     maxHp: 100,
     image: "/pokemon/lucario.gif",
-    role: "Agentic AI & Precision Logic",
+    role: "Master Data Validation",
     ability: "Inner Focus / Aura Sphere",
   },
 ];

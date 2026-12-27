@@ -87,7 +87,7 @@ function EducationCard({
             <h3 className="text-base font-semibold text-foreground leading-snug">
               {entry.degree}
             </h3>
-            {/* <p className="mt-0.5 text-sm font-medium text-[var(--pixel-red)]">{entry.school}</p> */}
+            <p className="mt-0.5 text-sm font-medium text-[var(--pixel-red)]">{entry.school}</p>
           </div>
           <div className="flex flex-wrap items-center gap-2 shrink-0">
             {entry.grade && (

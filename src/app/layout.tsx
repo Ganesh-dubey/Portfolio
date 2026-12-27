@@ -24,10 +24,9 @@ const pressStart2P = Press_Start_2P({
   display: "swap",
 });
 
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://yourusername.github.io";
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
 const TITLE = `${profile.name} — ${profile.role}`;
-const DESCRIPTION =
-  "Portfolio of Your Name: a Pokédex-style interactive résumé covering projects, experience, skills, and ways to get in touch. Replace this description in src/app/layout.tsx.";
+const DESCRIPTION = `${profile.name} | ${profile.role}. ${profile.positioning}`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

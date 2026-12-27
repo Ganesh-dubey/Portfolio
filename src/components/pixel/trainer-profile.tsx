@@ -1,56 +1,21 @@
 "use client";
 
 import { Bug, Coffee, Footprints, Star, Zap } from "lucide-react";
-import {
-  siAngular,
-  siBetterauth,
-  siDrizzle,
-  siExpress,
-  siGit,
-  siMongodb,
-  siMysql,
-  siNextdotjs,
-  siNodedotjs,
-  siPostgresql,
-  siPrisma,
-  siPython,
-  siReact,
-  siShadcnui,
-  siSpringboot,
-  siTailwindcss,
-  siTypescript,
-  siVercel,
-  siXyflow,
-} from "simple-icons";
+import { siSap, siPython, siGit, siPostman, siEclipseide } from "simple-icons";
 import { profile } from "@/data/profile";
 import { PixelAvatar, useTrainerDialogue } from "./pixel-avatar";
 import { CompanionSprite } from "@/components/bag/companion-sprite";
 import { TechIcon } from "@/components/shared/tech-icons";
 
 const TOP_SKILLS = [
-  { icon: siTypescript, name: "TypeScript" },
-  { icon: siReact, name: "React" },
-  { icon: siNextdotjs, name: "Next.js" },
-  { icon: siAngular, name: "Angular" },
-  { icon: siNodedotjs, name: "Node.js" },
-  { icon: siSpringboot, name: "Spring Boot" },
-  { icon: siPython, name: "Python" },
-  { icon: siShadcnui, name: "Shadcn/UI" },
-  { icon: siTailwindcss, name: "Tailwind CSS" },
-  { icon: siPrisma, name: "Prisma" },
-  { icon: siDrizzle, name: "Drizzle" },
-  { icon: siPostgresql, name: "PostgreSQL" },
-  { icon: siMysql, name: "SQLite" },
-  { icon: siMongodb, name: "MongoDB" },
-  { icon: siExpress, name: "Express" },
+  { icon: siSap, name: "SAP ABAP" },
+  { icon: siEclipseide, name: "Eclipse / ADT" },
+  { icon: siPostman, name: "Postman" },
   { icon: siGit, name: "Git" },
-  { icon: siXyflow, name: "xyflow" },
-  { icon: siBetterauth, name: "BetterAuth" },
-  { icon: siVercel, name: "Vercel" }
+  { icon: siPython, name: "Python" },
 ];
 
 const hometown = profile.location.split(",")[0].trim();
-const yearsBuilding = profile.stats.find((s) => s.label === "Years building")?.value ?? "4+";
 
 export function TrainerProfile() {
   const { line, cycle } = useTrainerDialogue();
@@ -110,14 +75,14 @@ export function TrainerProfile() {
               </div>
               <div>
                 <span className="font-pixel text-[8px] uppercase text-[var(--pixel-red)] font-bold block mb-0.5">JOURNEY</span>
-                <span className="font-bold text-foreground text-[11px] sm:text-xs">{yearsBuilding} Years</span>
+                <span className="font-bold text-foreground text-[11px] sm:text-xs">SAP since 2026</span>
               </div>
             </div>
 
             {/* Tech Badges */}
             <div className="border-2 border-border bg-card p-3 sm:p-4">
               <span className="font-pixel text-[8px] uppercase text-(--pixel-red) font-bold block mb-2 tracking-wider">
-                MASTER TECH STACK BADGES ({TOP_SKILLS.length})
+                TECH BADGES ({TOP_SKILLS.length})
               </span>
               <div className="flex sm:flex-wrap items-center gap-3 overflow-x-auto pb-2 sm:pb-0 sm:justify-center">
                 {TOP_SKILLS.map((skill) => (
@@ -145,11 +110,11 @@ export function TrainerProfile() {
               </span>
               <h4 className="font-pixel text-[10px] sm:text-[11px] font-bold text-foreground uppercase flex items-center gap-1.5 min-w-0">
                 <Sparkles size={13} className="text-amber-600 shrink-0" />
-                <span className="truncate">System Architecture & AI Engineering</span>
+                <span className="truncate">SAP ABAP Development</span>
               </h4>
             </div>
             <p className="text-xs text-foreground font-medium leading-relaxed pl-1">
-              Engineers end-to-end full-stack web applications, multi-agent AI debate engines, and web scrapers.
+              {profile.positioning}
             </p>
           </div>
 
@@ -161,7 +126,7 @@ export function TrainerProfile() {
                   <Zap size={12} fill="currentColor" />
                 </span>
                 <h4 className="font-pixel text-[10px] sm:text-[11px] font-bold text-foreground uppercase truncate">
-                  Full-Stack Deployment Blast
+                  Invoice Builder
                 </h4>
               </div>
               <span className="font-pixel text-[10px] sm:text-xs font-black text-[var(--pixel-red)] shrink-0">120</span>
